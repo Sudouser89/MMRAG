@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+python-dotenv
+llama-index
+llama-index-llms-ollama
+llama-index-embeddings-ollama
+llama-index-vector-stores-chroma
+llama-index-graph-stores-neo4j
+neo4j
+networkx
+matplotlib
+scikit-learn
+pandas
+spacy
+python-multipart
